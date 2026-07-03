@@ -1,5 +1,7 @@
 # Vibe Port Manager
 
+[English](./README_EN.md) | 中文
+
 一个给 vibe coding / agent coding 工作流使用的本地开发端口管理 Skill。它会为每个项目分配互不冲突、按顺序递增的端口段，并在全局与项目内生成端口台账文档，避免多个项目同时开发时反复撞端口。
 
 ## 适用场景
@@ -24,6 +26,7 @@
 ```text
 vibe-port-manager/
 ├── README.md
+├── README_EN.md
 ├── LICENSE
 ├── SKILL.md
 ├── agents/
@@ -200,7 +203,7 @@ VIBE_PORT_HOME=/tmp/vibe-port-registry \
 
 ```bash
 git init
-git add README.md LICENSE SKILL.md agents scripts .gitignore
+git add README.md README_EN.md LICENSE SKILL.md agents scripts .gitignore
 git commit -m "feat: open source vibe port manager"
 git branch -M main
 git remote add origin git@github.com:<your-name>/vibe-port-manager.git
