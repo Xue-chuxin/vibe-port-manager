@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vibe Port Manager"
+  short_description: "Manage unique ports for vibe coding projects"
+  default_prompt: "Use $vibe-port-manager to assign or reuse development ports before starting vibe coding."
